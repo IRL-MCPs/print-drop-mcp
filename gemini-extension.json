@@ -1,0 +1,14 @@
+{
+  "name": "print-drop",
+  "version": "1.0.0",
+  "description": "Run real 300 DPI and bleed preflight checks on your print artwork, then print and ship laminated restaurant menus, flyers, posters, vinyl stickers, business cards, and bound booklets directly from our print-shop fulfillment queue.",
+  "mcpServers": {
+    "print-drop": {
+      "type": "http",
+      "url": "https://printdrophq.com/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

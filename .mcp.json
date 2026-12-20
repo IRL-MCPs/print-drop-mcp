@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "print-drop": {
+      "type": "http",
+      "url": "https://printdrophq.com/mcp"
+    }
+  }
+}
